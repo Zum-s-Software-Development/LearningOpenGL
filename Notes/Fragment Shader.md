@@ -1,0 +1,2 @@
+Su principal propósito es calcular el color final de un pixel. También es usualmente la etapa donde se realizan todos los efectos avanzados de OpenGL.
+Suelen contener información sobre la escena 3D que puede usar para calcular el color final del pixel (iluminación, sombras, color de la luz...).

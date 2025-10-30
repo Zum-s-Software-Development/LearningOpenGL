@@ -1,0 +1,2 @@
+Recibe como `input` una colección de vértices que forman un primitivo, y tiene la habilidad de generar otras formas emitiendo nuevos vértices para formar nuevos (u otros) primitivos.
+El ejemplo más básico es que genere un triángulo de la forma dada.
