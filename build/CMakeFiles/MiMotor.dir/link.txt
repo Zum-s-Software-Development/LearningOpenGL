@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/MiMotor.dir/link.d CMakeFiles/MiMotor.dir/main.cpp.o CMakeFiles/MiMotor.dir/src/glad.c.o -o MiMotor  /usr/lib/libglfw.so.3.4 /usr/lib/libGL.so /usr/lib/libglm.a

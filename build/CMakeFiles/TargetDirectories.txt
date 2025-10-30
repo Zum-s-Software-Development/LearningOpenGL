@@ -1,0 +1,3 @@
+/home/zum/Documents/Personal-Proyects/Motor-Grafico/build/CMakeFiles/MiMotor.dir
+/home/zum/Documents/Personal-Proyects/Motor-Grafico/build/CMakeFiles/edit_cache.dir
+/home/zum/Documents/Personal-Proyects/Motor-Grafico/build/CMakeFiles/rebuild_cache.dir
