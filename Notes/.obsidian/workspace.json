@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "3948987de1c446f3",
+        "id": "135b3d17d6e146a7",
         "type": "tabs",
         "children": [
           {
-            "id": "9e935ba8f0b61783",
+            "id": "0442c5e9376e3826",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Vertex Shader.md",
+                "file": "Linking Vertex Attributes.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Vertex Shader"
+              "title": "Linking Vertex Attributes"
             }
           }
         ]
@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#version",
+                "query": "vbo",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -79,8 +79,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "7c51c26a6765fa66",
@@ -171,21 +170,26 @@
       "bases:Create new base": false
     }
   },
-  "active": "9e935ba8f0b61783",
+  "active": "bdc3c3dbbf86efba",
   "lastOpenFiles": [
+    "assets/Vertex Buffer Data Format.png",
+    "Linking Vertex Attributes.md",
+    "assets",
     "Hello Triangle.md",
-    "Vertex Shader.md",
-    "Shader.md",
+    "Shader Program.md",
+    "Fragment Shader.md",
+    "Compiling a shader.md",
     "Everything to know before starting a Triangle.md",
+    "Vertex Shader.md",
+    "Untitled.base",
+    "2025-10-30.md",
+    "Untitled.canvas",
+    "Shader.md",
     "Getting Started.md",
     "Hello Window.md",
-    "2025-10-30.md",
-    "Fragment Shader.md",
     "Geometry Shader.md",
     "Pasted image 20251030165911.png",
-    "Untitled.canvas",
     "create a link.md",
-    "Welcome.md",
-    "Untitled"
+    "Welcome.md"
   ]
 }

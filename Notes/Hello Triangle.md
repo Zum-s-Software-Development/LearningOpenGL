@@ -51,3 +51,13 @@ El cuarto parámetro es la manera en que queremos que la gráfica interprete la 
 Como nuestro objetivo es un triángulo, que no cambia y se queda igual para cada `render call`, podemos usar `GL_STATIC_DRAW`.
 
 _Hasta el momento, hemos guardado la información de los vértices en la memoria de la gráfica manejada por el buffer de vértice llamado VBO. Ahora, queremos crear un [[Vertex Shader]] y un `fragment shader` que procese esa información._
+
+Una vez hecho el shader, podemos pasar a compilarlo: [[Compiling a shader]].
+
+Ya compilado, vamos al [[Fragment Shader]], que es el segundo y último `shader` que crearemos para renderizar un triángulo.
+
+Hecho el Fragment Shader, solo nos queda conectar ambos `shaders` en un [[Shader Program]] que usamos para renderizar.
+
+Ya con el programa [[Shader Program]], hemos enviado la información de los vértices de entrada a la GPU, y le hemos dicho cómo debe procesar la información de [[Vertex Shader]] y [[Fragment Shader]], pero todavía no sabe cómo interpretar la información de los vértices en la memoria, y cómo debe conectar la información de los vértices a los atributos del [[Vertex Shader]].
+
+Para esto, ver: [[Linking Vertex Attributes]].
