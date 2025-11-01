@@ -22,5 +22,11 @@ La función `glVertexAttribPointer()` tiene algunos parámetros:
 - El quinto parámetro es el `stride`, que nos dice el espacio entre atributos de vértice consecutivos. Como el siguiente lote de información de posición está localizado en exactamente 3 lugares hacia la derecha en tamaño de un `float`, especificamos ese como el valor del `stride`.
 - El último parámetro es de tipo (void*). Este es el offset de dónde empieza la información de posición en el buffer. Como la información está al comienzo del array, es solo 0.
 
-Cada vértice toma su información de la memoria manejada por el VBO que este `bindeado` a `GL_ARRAY_BUFFER` cuando se llama a `glVertexAttribPointer()`.
+Cada vértice toma su información de la memoria manejada por el `VBO` que este `bindeado` a `GL_ARRAY_BUFFER` cuando se llama a `glVertexAttribPointer()`.
 
+Sabiendo como OpenGL debe interpretar la información de los vértices, debemos también habilitar los atributos de los vértices con `glEnableVertexAttribArray`, dándole la localización de los atributos de vértice como parámetro; por defecto están desactivados.
+```c
+glEnableVertexAttribArray(0);
+```
+
+Ahora podemos regresar a [[Hello Triangle]].
