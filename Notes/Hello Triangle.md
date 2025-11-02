@@ -388,3 +388,5 @@ void framebuffer_size_callback(GLFWwindow* window, int width, int height)
 }
 ```
 
+
+El siguiente capítulo es [[Shaders]].

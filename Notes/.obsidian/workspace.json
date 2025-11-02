@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Hello Triangle.md",
+                "file": "Shaders.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Hello Triangle"
+              "title": "Shaders"
             }
           }
         ]
@@ -78,7 +78,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "7c51c26a6765fa66",
@@ -171,8 +172,10 @@
   },
   "active": "18104c40eb4a24ea",
   "lastOpenFiles": [
-    "assets/F.png",
+    "Vectors.md",
+    "Shaders.md",
     "Hello Triangle.md",
+    "assets/F.png",
     "Untitled.md",
     "Linking Vertex Attributes.md",
     "Shader Program.md",
